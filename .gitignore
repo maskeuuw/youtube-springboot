@@ -74,6 +74,7 @@ lerna-debug.log*
 # ==========================================
 HELP.md
 .mvn/wrapper/maven-wrapper.jar
+.log
 
 # ==========================================
 # IntelliJ IDEA Specific 
